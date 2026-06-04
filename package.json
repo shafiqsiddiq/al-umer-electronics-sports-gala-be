@@ -1,0 +1,16 @@
+{
+  "name": "cricket-sanity",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "sanity dev",
+    "build": "sanity build",
+    "deploy": "sanity deploy"
+  },
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "sanity": "^5.28.0",
+    "styled-components": "^6.4.2"
+  }
+}
