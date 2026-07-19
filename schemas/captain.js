@@ -16,7 +16,7 @@ export default {
           invert: false,
         }),
     },
-    { name: "email", title: "Email", type: "string", validation: (Rule) => Rule.required().email() },
+    { name: "villageOrCity", title: "Village/City Name", type: "string", validation: (Rule) => Rule.required() },
     { name: "phone", title: "Phone", type: "string" },
     {
       name: "whatsapp",
@@ -40,6 +40,6 @@ export default {
     },
   ],
   preview: {
-    select: { title: "name", subtitle: "email", media: "profilePicture" },
+    select: { title: "name", subtitle: "whatsapp", media: "profilePicture" },
   },
 };
