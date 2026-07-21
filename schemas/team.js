@@ -65,6 +65,13 @@ export default {
       description: "Admin confirms entry fee payment",
       initialValue: false,
     },
+    {
+      name: "entryFeeRejected",
+      title: "Entry Fee Rejected",
+      type: "boolean",
+      description: "Admin rejected the uploaded receipt; captain must re-upload",
+      initialValue: false,
+    },
   ],
   preview: {
     select: { title: "name", subtitle: "section" },
