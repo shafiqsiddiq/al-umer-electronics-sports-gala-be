@@ -66,6 +66,20 @@ export default {
       initialValue: false,
     },
     {
+      name: "entryFeePaid",
+      title: "Entry Fee Paid (PKR)",
+      type: "number",
+      description: "Amount received from the team so far (full fee is Rs. 5,000)",
+      initialValue: 0,
+      validation: (Rule) => Rule.min(0),
+    },
+    {
+      name: "entryFeeReceivedBy",
+      title: "Entry Fee Received By",
+      type: "string",
+      description: "Name of the person who collected the payment",
+    },
+    {
       name: "entryFeeRejected",
       title: "Entry Fee Rejected",
       type: "boolean",

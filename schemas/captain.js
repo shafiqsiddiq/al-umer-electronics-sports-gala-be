@@ -4,7 +4,7 @@ export default {
   type: "document",
   fields: [
     { name: "name", title: "Full Name", type: "string", validation: (Rule) => Rule.required() },
-    { name: "fatherName", title: "Father Name", type: "string", validation: (Rule) => Rule.required() },
+    { name: "fatherName", title: "Father Name", type: "string" },
     {
       name: "cnic",
       title: "CNIC",
