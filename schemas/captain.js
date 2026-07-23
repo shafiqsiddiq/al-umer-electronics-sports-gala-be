@@ -9,14 +9,9 @@ export default {
       name: "cnic",
       title: "CNIC",
       type: "string",
-      description: "Format: 35201-8511102-5",
-      validation: (Rule) =>
-        Rule.required().regex(/^\d{5}-\d{7}-\d{1}$/, {
-          name: "cnic",
-          invert: false,
-        }),
+      description: "Optional. Format: 35201-8511102-5",
     },
-    { name: "villageOrCity", title: "Village/City Name", type: "string", validation: (Rule) => Rule.required() },
+    { name: "villageOrCity", title: "Village/City Name", type: "string" },
     { name: "phone", title: "Phone", type: "string" },
     {
       name: "whatsapp",
