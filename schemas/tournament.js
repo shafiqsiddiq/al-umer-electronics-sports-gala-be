@@ -15,9 +15,9 @@ export default {
     },
     { name: "totalTeams", title: "Total Teams", type: "number", initialValue: 48 },
     { name: "teamsPerSection", title: "Teams Per Section", type: "number", initialValue: 16 },
-    { name: "mainQualifiersPerSection", title: "Main Qualifiers Per Section", type: "number", initialValue: 2 },
-    { name: "loserBracketQualifiers", title: "Loser Bracket Qualifiers", type: "number", initialValue: 2 },
-    { name: "finalStageTeams", title: "Final Stage Teams", type: "number", initialValue: 8 },
+    { name: "mainQualifiersPerSection", title: "Main Qualifiers Per Section", type: "number", initialValue: 4 },
+    { name: "loserBracketQualifiers", title: "Loser / Knockout Qualifiers (total)", type: "number", initialValue: 4 },
+    { name: "finalStageTeams", title: "Final Stage Teams (Top 16)", type: "number", initialValue: 16 },
     {
       name: "finalStageFormat",
       title: "Final Stage Format",

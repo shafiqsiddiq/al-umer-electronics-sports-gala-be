@@ -21,7 +21,15 @@ export default {
       title: "Section",
       type: "string",
       options: {
-        list: ["A", "B", "C", "loser", "final"],
+        list: [
+          "A",
+          "B",
+          "C",
+          "loser",
+          "loser_ab",
+          "knockout",
+          "final",
+        ],
       },
     },
     {
@@ -32,6 +40,7 @@ export default {
         list: [
           { title: "Main Knockout", value: "main" },
           { title: "Loser Bracket", value: "loser" },
+          { title: "Round of 16", value: "round16" },
           { title: "Quarter Final", value: "quarter" },
           { title: "Semi Final", value: "semi" },
           { title: "Final", value: "final" },
