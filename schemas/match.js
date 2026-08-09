@@ -63,6 +63,13 @@ export default {
     { name: "team1Runs", title: "Team 1 Runs", type: "number" },
     { name: "team2Runs", title: "Team 2 Runs", type: "number" },
     {
+      name: "liveScoreJson",
+      title: "Live Score JSON",
+      type: "text",
+      description: "Ball-by-ball scoreboard state for OBS overlay (managed by scorer)",
+      rows: 4,
+    },
+    {
       name: "winner",
       title: "Winner",
       type: "reference",
